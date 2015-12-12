@@ -38,4 +38,6 @@ Add the following line into meta.xml
 
 ### Step 7
 
-You should now have a working account system tied into your own resource :D
+You should now have a working account system tied into your own resource :dancer: 
+
+# This section is not finished yet - These are simple guidelines and not full installation instructions
