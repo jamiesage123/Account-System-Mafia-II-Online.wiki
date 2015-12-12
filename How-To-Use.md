@@ -40,4 +40,4 @@ Add the following line into meta.xml
 
 You should now have a working account system tied into your own resource :dancer: 
 
-# This section is not finished yet - These are simple guidelines and not full installation instructions
+## This section is not finished yet - These are simple guidelines and not full installation instructions
