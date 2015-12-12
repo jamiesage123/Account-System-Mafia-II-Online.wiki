@@ -3,6 +3,10 @@ I have attempted to make this system as simple and easy to use and integrate as 
 
 Follow the simple steps below to initially set up the account system.
 
+### Requirements
+* MySQL database
+* MySQL module installed
+
 ### Step 1
 Copy all the files in this repository into your resource, merging the client and server folders.
 
