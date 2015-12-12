@@ -12,7 +12,7 @@ You will notice that there is a handler for `onPlayerConnect` and several variab
 
 To add a new variable into the table (so that you can reference it by accountData[playerid].yourVariable), create a new line at the bottom of the function and add:
 
-accountData[playerid].yourVariable <- 0;
+`accountData[playerid].yourVariable <- 0;`
 
 Obviously, you can change `yourVariable` to the name of the variable you would like to create.
 
